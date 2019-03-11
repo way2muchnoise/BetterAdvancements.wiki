@@ -2,7 +2,8 @@
 
 ### widgets.png
 This is the only texture you need to change compared to vanilla.
-You'll need to add grey scale version of the icons and the title box, this will be used when recolouring.  
+First off extend the top boxes to full width of the texture sheet.
+Next, you'll need to add grey scale version of the icons and the title box, this will be used when recolouring.  
 In the image it is the 4th box on the top and the bottom 3 icons.  
 ![](https://github.com/way2muchnoise/BetterAdvancements/blob/master/src/main/resources/assets/betteradvancements/textures/gui/widgets.png)  
 From rows bottom to top:
