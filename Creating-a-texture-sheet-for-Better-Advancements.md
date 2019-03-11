@@ -2,9 +2,11 @@
 
 ### widgets.png
 This is the only texture you need to change compared to vanilla.
-You'll need to add grey scale version of each texture on the sheet, this will be used when recolouring.  
+You'll need to add grey scale version of the icons and the title box, this will be used when recolouring.  
 In the image it is the 4th box on the top and the bottom 3 icons.  
-![](https://github.com/way2muchnoise/BetterAdvancements/blob/master/src/main/resources/assets/betteradvancements/textures/gui/widgets.png)
+![](https://github.com/way2muchnoise/BetterAdvancements/blob/master/src/main/resources/assets/betteradvancements/textures/gui/widgets.png)  
+From rows bottom to top:
+Title completed, title uncompleted, description box, title grey scale, icons completed, icons uncompleted, icons grey scale.
 
 ### window.png
 This is the same as the vanilla window texture for the advancement screen.  
