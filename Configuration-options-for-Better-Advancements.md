@@ -1,5 +1,8 @@
 This pages provides an overview of the options available in Better Advancements.
-The location of the config file is `config/betteradvancements.json`, you can find a full sample at the bottom of the page if no config was generated upon first start.
+
+The location of the config file depends on your mod loader:
+- NeoForge - `config/betteradvancements-client.toml`
+- Fabric - `config/betteradvancements.json`
 
 ## Overview of config options
 | Config value | Type | Default | Description |
