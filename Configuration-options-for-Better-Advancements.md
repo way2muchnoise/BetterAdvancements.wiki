@@ -42,6 +42,7 @@ The location of the config file depends on your mod loader:
   "defaultZoom": 1.0,
   "criteriaDetail": "Default",
   "criteriaDetailRequiresShift": false,
+  "colorWholeCriteriaText": false,
   "addInventoryButton": false,
   "defaultDrawDirectLines": false,
   "defaultHideLines": false,
