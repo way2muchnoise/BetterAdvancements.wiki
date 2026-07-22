@@ -18,6 +18,7 @@ The location of the config file depends on your mod loader:
 | `defaultZoom` | Float | `1.0` | Sets the default zoom level for the advancements screen. Zoom changes in steps of `0.1` and is limited between `0.4` and `1.6`. |
 | `criteriaDetail` | Dropdown | `DEFAULT` | Controls how much criteria/progress detail is shown for advancements. Available options come are `OFF` (Vanilla), `DEFAULT` (lists only the achieved criteria), `SPOILER` (lists only the not achieved critera), or `ALL` (lists both achieved and not achieved critera). |
 | `criteriaDetailRequiresShift` | Boolean | `false` | If enabled, criteria details are only shown while holding Shift. |
+| `colorWholeCriteriaText` | Boolean | `false` | If enabled, criteria details are colored red or green depending on completion. Default it is only the x or v mark that is colored |
 | `addInventoryButton` | Boolean | `false` | Adds an inventory button to the advancements screen. |
 | `defaultDrawDirectLines` | Boolean | `false` | Draws direct connection lines between advancements by default. |
 | `defaultHideLines` | Boolean | `false` | Hides advancement connection lines by default. |
