@@ -19,6 +19,7 @@ The location of the config file depends on your mod loader:
 | `criteriaDetail` | Dropdown | `DEFAULT` | Controls how much criteria/progress detail is shown for advancements. Available options come are `OFF` (Vanilla), `DEFAULT` (lists only the achieved criteria), `SPOILER` (lists only the not achieved critera), or `ALL` (lists both achieved and not achieved critera). |
 | `criteriaDetailRequiresShift` | Boolean | `false` | If enabled, criteria details are only shown while holding Shift. |
 | `colorWholeCriteriaText` | Boolean | `false` | If enabled, criteria details are colored red or green depending on completion. Default it is only the x or v mark that is colored |
+| `criteriaRotationSpeed` | Integer slider | `3` | Controls speed at which pages of critera rotate, default is 3. Accepts values between 1 and 10 |
 | `addInventoryButton` | Boolean | `false` | Adds an inventory button to the advancements screen. |
 | `defaultDrawDirectLines` | Boolean | `false` | Draws direct connection lines between advancements by default. |
 | `defaultHideLines` | Boolean | `false` | Hides advancement connection lines by default. |
@@ -43,6 +44,7 @@ The location of the config file depends on your mod loader:
   "criteriaDetail": "Default",
   "criteriaDetailRequiresShift": false,
   "colorWholeCriteriaText": false,
+  "criteriaRotationSpeed": 3,
   "addInventoryButton": false,
   "defaultDrawDirectLines": false,
   "defaultHideLines": false,
